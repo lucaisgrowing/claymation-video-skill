@@ -1,0 +1,50 @@
+{
+  "project_title": "为什么微波炉不能放金属？(Why You Shouldn't Put Metal in a Microwave)",
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+  "stop_motion_fps": 12,
+  "corner_badge": "科普内容 无不良引导 请勿模仿",
+  "style_anchor": "Stop-motion claymation miniature diorama style, Aardman-inspired handcrafted matte polymer clay textures with subtle sculpting marks and faint fingerprints, stylized clay figures with expressive wide white eyes and round black pupils, tabletop miniature set with tactile handmade props, shallow depth of field macro miniature photography, soft realistic studio lighting, cinematic 16:9 composition, no readable text or letters anywhere in frame.",
+  "negative_prompt": "photorealistic, real human, 3D CGI render, Unreal Engine, glossy plastic, smooth Pixar style, anime, 2D illustration, readable text, letters, numbers, watermark, logo, blurry, distorted fingers, fast motion blur",
+  "characters": {
+    "CHAR_CHEF": "claymation young man in his late 20s, thick dark sculpted eyebrows, wide expressive white eyes with round black pupils, messy brown clay hair, matte cream sweater with rolled sleeves and a teal clay apron"
+  },
+  "shots": [
+    {
+      "id": "01",
+      "segment": "hook",
+      "duration_sec": 2.5,
+      "narration": "为什么一把小铁勺放进微波炉，三秒就能原地冒火花？",
+      "subtitle": "为什么铁勺进微波炉三秒就冒火花？",
+      "camera": "Medium close-up, slow dolly-in",
+      "sfx": "spark_zap",
+      "t2i_prompt": "Medium close-up of a claymation young man in his late 20s, thick dark sculpted eyebrows, wide expressive white eyes with round black pupils, messy brown clay hair, matte cream sweater and teal clay apron, nervously placing a miniature matte gray clay metal spoon inside a retro miniature clay microwave on a cozy wooden kitchen counter, bright yellow sculpted clay lightning sparks popping off the spoon tip. Stop-motion claymation miniature diorama style, Aardman-inspired handcrafted matte polymer clay textures with subtle sculpting marks, macro shallow depth of field, soft warm studio lighting, no readable text or letters.",
+      "i2v_motion_prompt": "Stop-motion claymation animation. The clay man pulls his hand back in shock as small sculpted yellow clay sparks crackle and pop around the metal spoon inside the miniature microwave. Camera performs a slow dolly-in. Tactile handcrafted stop-motion cadence, maintain exact clay textures.",
+      "clip_path": "clips/01.mp4"
+    },
+    {
+      "id": "02",
+      "segment": "misconception",
+      "duration_sec": 3.0,
+      "narration": "很多人以为微波炉加热是靠烤，把金属放进去只是导热太快。",
+      "subtitle": "很多人以为只是金属导热太快",
+      "camera": "Medium shot, gentle pan right",
+      "sfx": "whoosh_soft",
+      "t2i_prompt": "Medium shot of a cutaway miniature clay kitchen oven glowing warmly from inside, a claymation young man in matte cream sweater and teal clay apron shrugging casually with raised sculpted eyebrows beside a tabletop clay bowl of soup with fluffy cotton wool steam rising. Stop-motion claymation miniature diorama style, Aardman-inspired handcrafted matte polymer clay textures, expressive wide white eyes and round black pupils, macro miniature lens with shallow depth of field, warm studio lighting, no readable text or letters.",
+      "i2v_motion_prompt": "Stop-motion claymation animation. The clay man shrugs casually and nods while fluffy cotton wool steam drifts slowly upward from the miniature soup bowl. Camera performs a gentle pan right. Tactile stop-motion movement.",
+      "clip_path": "clips/02.mp4"
+    },
+    {
+      "id": "03",
+      "segment": "mechanism",
+      "duration_sec": 3.5,
+      "narration": "其实微波炉靠电磁波疯狂晃动水分子，但一碰到金属尖端，电荷全挤在一起直接击穿空气！",
+      "subtitle": "电磁波让电荷在尖端聚集击穿空气！",
+      "camera": "Macro close-up, slow zoom-in",
+      "sfx": "electric_hum",
+      "t2i_prompt": "Macro tabletop diorama close-up of a miniature sculpted silver-gray clay fork tip surrounded by tiny glowing matte blue and yellow clay beads representing electric charges clustering tightly at the pointed prongs, with a sculpted jagged yellow clay lightning arc jumping across the gap to a miniature clay wall. Stop-motion claymation miniature diorama style, handcrafted matte polymer clay textures with visible sculpting marks, shallow depth of field, dramatic miniature studio lighting, no readable text or letters.",
+      "i2v_motion_prompt": "Stop-motion claymation animation. Tiny sculpted glowing clay beads slide rapidly toward the tips of the clay fork and a jagged sculpted yellow clay spark arcs across to the miniature wall. Camera performs a slow macro push-in. Tactile handcrafted stop-motion movement.",
+      "clip_path": "clips/03.mp4"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/
+clips/
+demo/
+*.mp4
+*.mp3
+*.wav
+.env
